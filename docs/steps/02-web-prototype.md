@@ -56,16 +56,16 @@ Use CSV to back up, restore, or move walks. Re-importing skips walks that alread
 
 #### Code and data
 
-- **Components:** one reusable `PillGroup` handles every set of pills. Tapping a selected pill clears it again, following Nielsen's "user control and freedom" heuristic.
-- **Storage layer:** `storage.js` holds all data access (`getWalks`, `saveWalk`, `updateWalk`, `deleteWalk`, import). Later the backend can sit behind the same functions without rewriting the screens.
-- **Immutable updates:** edits create new arrays and objects with `map`, `filter`, and `...` spread instead of changing saved data in place.
-- **Routing:** React Router with clean URLs (`/`, `/log`, `/stats`, `/walks`). `/log/:id` reuses one form for editing, and the URL decides the mode. ([#10](https://github.com/xkh-dev/walk-log/issues/10))
-- **Derived, not stored:** calendar colors, recent places and recent companions are worked out from saved walks, not kept as separate data.
-- **Dates:** a walk's `date` is its local calendar day, and `createdAt` is its exact save time in UTC. Building dates from local parts fixed an off-by-one-day bug caused by `toISOString()` in Moscow time.
-- **Identity:** every walk has a stable UUID `id`. An object's own key is `id`; references use names like `userId` and `walkId`.
-- **Import rules:** CSV import skips walks whose `id` already exists and never assigns new IDs. Matching by content was rejected because two real walks can look identical.
-- **Database prep:** added `userId` and `schemaVersion` to CSV columns and documented the walk fields, import rules, and planned Supabase table in the [data model](../data-model.md).
-- **Bug fixes:**
+- One reusable `PillGroup` component handles every set of pills. Tapping a selected pill clears it again, following Nielsen's "user control and freedom" heuristic.
+- Storage `storage.js` holds all data access (`getWalks`, `saveWalk`, `updateWalk`, `deleteWalk`, import). Later the backend can sit behind the same functions without rewriting the screens.
+- Edits create new arrays and objects with `map`, `filter`, and `...` spread instead of changing saved data in place.
+- Routing. React Router with clean URLs (`/`, `/log`, `/stats`, `/walks`). `/log/:id` reuses one form for editing, and the URL decides the mode. ([#10](https://github.com/xkh-dev/walk-log/issues/10))
+- Calendar colors, recent places and recent companions are worked out from saved walks, not kept as separate data.
+- A walk's `date` is its local calendar day, and `createdAt` is its exact save time in UTC. Building dates from local parts fixed an off-by-one-day bug caused by `toISOString()` in Moscow time.
+- Every walk has a stable UUID `id`. An object's own key is `id`; references use names like `userId` and `walkId`.
+- CSV import skips walks whose `id` already exists and never assigns new IDs. Matching by content was rejected because two real walks can look identical.
+- Added `userId` and `schemaVersion` to CSV columns and documented the walk fields, import rules, and planned Supabase table in the [data model](../data-model.md).
+- Bug fixes:
   - Pinned the dev server to port 5173 after walks seemed to disappear; browser storage is separate for each port.
   - Fixed the bottom sheet stretching instead of fitting its content, and removed duplicate CSS rules.
 

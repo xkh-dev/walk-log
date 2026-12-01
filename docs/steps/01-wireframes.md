@@ -14,10 +14,10 @@ Outcome: a clear set of product values, wireframes for every main screen, a list
 
 Nothing shipped yet. The wireframes designed these flows:
 
-- **Log a walk:** answer four optional questions (where, when, how long, who) by tapping pills and a duration stepper.
-- **Walk home:** a weekly quote, the latest walk, totals, and a short summary of your usual walk.
-- **Stats:** calm patterns instead of scores: time of day, type of place, and friendly totals.
-- **Edit and delete:** the same form pre-filled, with a confirmation before a walk is deleted forever.
+- Answer four optional questions (where, when, how long, who) by tapping pills and a duration stepper.
+- A weekly quote, the latest walk, totals, and a short summary of your usual walk.
+- Calm patterns instead of scores: time of day, type of place, and friendly totals.
+- The same form pre-filled, with a confirmation before a walk is deleted forever.
 
 ### Design and research
 
