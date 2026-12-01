@@ -14,37 +14,14 @@ Outcome: a three-tab React app with a bottom-sheet Log form, edit and delete, a 
 
 *The first web prototype made it possible to log walks, revisit them, and see simple patterns in one place.*
 
-#### Log a walk in a sheet
-
-Open the Log form as a bottom sheet with close and save buttons. The same layout is used for creating and editing. ([#9](https://github.com/xkh-dev/walk-log/issues/9))
-
-#### Fill in more walk details
-
-Choose a city (Moscow by default), add a place or companion with recent-entry suggestions, and pick a date with the native date picker. A known place fills in its place type, and durations display consistently (60m → 1h). ([#18](https://github.com/xkh-dev/walk-log/issues/18), [#45](https://github.com/xkh-dev/walk-log/issues/45))
-
-#### Save walks in this browser
-
-Walks are saved locally and stay available in the same browser. ([#5](https://github.com/xkh-dev/walk-log/issues/5))
-
-#### Move between the main screens
-
-Switch between the Walk home, Stats, and All Walks screens. The tab bar hides on focused screens like the Log sheet. ([#4](https://github.com/xkh-dev/walk-log/issues/4), [#6](https://github.com/xkh-dev/walk-log/issues/6), [#7](https://github.com/xkh-dev/walk-log/issues/7), [#8](https://github.com/xkh-dev/walk-log/issues/8))
-
-#### See patterns in Stats
-
-Totals in hours and approximate km, an atmosphere bar for time of day, and an environmental landscape column for place types. ([#11](https://github.com/xkh-dev/walk-log/issues/11))
-
-#### Edit or delete a walk
-
-Tap a walk to open it in the form, update it, or delete it after confirming. ([#13](https://github.com/xkh-dev/walk-log/issues/13))
-
-#### Browse walks by date
-
-All Walks groups walks under day headings. Tapping a day on the calendar scrolls to it. Days are colored by place type, and a walk without a place type uses a neutral color. ([#16](https://github.com/xkh-dev/walk-log/issues/16))
-
-#### Import and export walks
-
-Use CSV to back up, restore, or move walks. Re-importing skips walks that already exist, so nothing is duplicated. ([#15](https://github.com/xkh-dev/walk-log/issues/15))
+- Log a walk in a sheet. Open the Log form as a bottom sheet with close and save buttons. The same layout is used for creating and editing. ([#9](https://github.com/xkh-dev/walk-log/issues/9)).
+- Fill in more walk details. Choose a city (Moscow by default), add a place or companion with recent-entry suggestions, and pick a date with the native date picker. A known place fills in its place type, and durations display consistently (60m → 1h). ([#18](https://github.com/xkh-dev/walk-log/issues/18), [#45](https://github.com/xkh-dev/walk-log/issues/45)).
+- Save walks in this browser. Walks are saved locally and stay available in the same browser. ([#5](https://github.com/xkh-dev/walk-log/issues/5)).
+- Switch between the Walk home, Stats, and All Walks screens. The tab bar hides on focused screens like the Log sheet. ([#4](https://github.com/xkh-dev/walk-log/issues/4), [#6](https://github.com/xkh-dev/walk-log/issues/6), [#7](https://github.com/xkh-dev/walk-log/issues/7), [#8](https://github.com/xkh-dev/walk-log/issues/8)).
+- See patterns in Stats. Totals in hours and approximate km, an atmosphere bar for time of day, and an environmental landscape column for place types. ([#11](https://github.com/xkh-dev/walk-log/issues/11)).
+- Edit or delete a walk. Tap a walk to open it in the form, update it, or delete it after confirming. ([#13](https://github.com/xkh-dev/walk-log/issues/13)).
+- Browse walks by date. All Walks groups walks under day headings. Tapping a day on the calendar scrolls to it. Days are colored by place type, and a walk without a place type uses a neutral color. ([#16](https://github.com/xkh-dev/walk-log/issues/16)).
+- Import and export walks. Use CSV to back up, restore, or move walks. Re-importing skips walks that already exist, so nothing is duplicated. ([#15](https://github.com/xkh-dev/walk-log/issues/15))
 
 ### Design and research
 

@@ -12,7 +12,7 @@ Outcome: a clear set of product values, wireframes for every main screen, a list
 
 ### For walkers
 
-Nothing shipped yet. The wireframes designed these flows:
+*The wireframes designed these flows:*
 
 - Answer four optional questions (where, when, how long, who) by tapping pills and a duration stepper.
 - A weekly quote, the latest walk, totals, and a short summary of your usual walk.
