@@ -4,7 +4,9 @@
 
 ## Goal
 
-Outcome:
+Finish the web MVP: a design system and the MVP UI, plus Settings, stats, and a demo page.
+
+Outcome: the frontend polish shipped (dark theme, Settings, and stable loading), and the design system turned into a bigger question. The walk card found its direction in stamps, but the MVP UI, Settings, stats, and the demo page moved on to Step 5 or back to the backlog.
 
 ## Done
 
