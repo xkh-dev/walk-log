@@ -1,6 +1,6 @@
 # Step 4: Frontend and docs
 
-**Dates:** 2026-11-11 – 2026-11-24
+**Dates:** 11.11.2026–24.11.2026
 
 ## Goal
 

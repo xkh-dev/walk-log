@@ -1,6 +1,6 @@
 # Step <N>: <Step name>
 
-**Dates:**
+**Dates:** dd.mm.yyyy–dd.mm.yyyy
 
 ## Goal
 
