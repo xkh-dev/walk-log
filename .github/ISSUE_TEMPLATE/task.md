@@ -8,9 +8,9 @@ assignees: ''
 
 ## User story
 
-<!-- Story issues only. Delete this section for Epic, Task, Bug, Spike, and Design issues. -->
+<!-- Optional Story issues only. Delete this section for Epic, Task, Bug, Spike, and Design issues. -->
 
-As a person using Walk, Log, I want to <!-- a specific outcome -->, so I can keep a calm record of my walks.
+As a walker, I want <!-- a need, not a screen or design -->, so that <!-- a reason the need doesn't already give -->.
 
 ## Context
 

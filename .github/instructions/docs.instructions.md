@@ -51,7 +51,7 @@ Organize docs by purpose (Diátaxis):
 - Reference: `data-model.md`, `design-system.md`, `stats-plan.md`
 - How-to: `CONTRIBUTING.md`, `testing.md`, `tooling.md`
 - Overview: root `README.md`, `docs/README.md` (index)
-- Learning: `learning-log.md`
+- Records: `build-log.md`, `epics/`, `steps/`
 
 New doc types need a clear reader and a place in this list.
 
@@ -74,17 +74,16 @@ New doc types need a clear reader and a place in this list.
 - Include the sections Status, Date, Context, Options, Decision, and Consequences. Keep it about one screen.
 - Never rewrite an accepted ADR. Write a new one and set the old one's Status to "Replaced by NNN".
 
-## Learning log
+## Build log
 
-Every PR that introduces or relies on a concept adds an entry, newest first:
+The build log has one H2 per Step and one H3 per issue entry. Title entries `YYYY-MM-DD · #<issue> <issue title>` and list their PR numbers. Use the entry format for the issue type:
 
-```markdown
-## 2026-11-08 · Move local walks into the account on sign-in (#51)
-
-- **Idempotent upsert**: A read-back check lets sign-in transfer existing walks without changing their IDs. Where: `src/lib/moveLocalWalks.js`. Read more: [Supabase JavaScript upsert](https://supabase.com/docs/reference/javascript/upsert).
-```
-
-Use the concept's name as the bold label, not a generic label such as "Concept." End every entry heading with the PR number. Concepts are worth studying (upsert, RLS, React context, stale-while-revalidate), not every line changed.
+- Story: the user story, what changed for people using the app, and why.
+- Task: what changed and why.
+- Bug: what broke, the cause, and the fix.
+- Spike: the question, the answer, and a link to the ADR.
+- Design: what I tried, kept, or dropped and why, with a link to the Figma frame.
+- Any type: an optional `Learned` line for a concept worth studying.
 
 ## Don't
 
