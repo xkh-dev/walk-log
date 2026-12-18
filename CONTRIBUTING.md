@@ -21,19 +21,62 @@ Follow the [commit message instructions](.github/commit-instructions.md). Keep t
 - Complete the relevant [manual checks](docs/testing.md) for user-facing changes.
 - Review the diff for secrets, unrelated changes, and undocumented behavior.
 - Update the relevant docs using the [docs map](.github/copilot-instructions.md#docs).
-- Add a [learning log](docs/learning-log.md) entry when the change introduces or relies on a concept worth studying.
+- Add a [build log](docs/build-log.md) entry for Story, Task, Bug, and Spike issues.
 - The pull request workflow checks Markdown and links.
 
 ## Reusable Copilot commands
 
-- `/start-task <issue-number>` — require a clean `main`, create a branch by the rule above, implement the issue, update docs and the learning log, run checks, then hand over the review, commit, push, PR, merge, and cleanup steps with prepared commands and PR text. It doesn't commit, push, open a PR, wait for checks, merge, or clean up for you.
-- `/new-issue <description>` — create a task issue from your description with the task template and add it to the Steps project.
+- `/start-task <issue-number>` — require a clean `main`, create a branch by the rule above, implement the issue, update the build log or write a Spike ADR, run checks, then hand over the review, commit, push, PR, merge, and cleanup steps with prepared commands and PR text. It doesn't commit, push, open a PR, wait for checks, merge, or clean up for you.
+- `/new-issue <description>` — pick an issue type, follow the Issues rules below, match an open Epic when relevant, and create the issue in the Steps project.
 - `/write-adr <decision>` — draft the next numbered ADR using `docs/decisions/template.md`.
 - `/write-step-summary <step number> [notes]` — draft or refresh a Step summary from project history and pasted notes. Notes can include `goal:`, `outcome:`, or `retro:` text and work to sort into the Done subsections. For example:
 
   ```text
   /write-step-summary 4 goal: Make logging feel calmer. outcome: partly met because the save flow still needs work. Figma: explored stamp references for the Log screen. retro: paper prototypes helped; test the press animation with reduced motion next.
   ```
+
+## Records
+
+| Type | Record | Written by |
+| --- | --- | --- |
+| Epic | Epic doc in `docs/epics/` | Dia |
+| Story, Task, Bug | Build log entry | Copilot in `/start-task` |
+| Spike | Build log entry and ADR | Copilot for code spikes, Dia for research spikes |
+| Design | Build log entry and Figma frame | Dia |
+| Step | Step summary with retro | Dia with `/write-step-summary` |
+
+## Issues
+
+### Types
+
+- Epic: work with sub-issues that spans more than one Step.
+- Story: a change people using the app would notice.
+- Task: a change only the code, docs, or tools would notice.
+- Bug: something that worked, or should have worked, and doesn't.
+- Spike: a question to answer before deciding. It ends in an ADR.
+- Design: work in Figma. It ends in a frame and a build-log entry.
+
+### Titles
+
+- Use `Area: Thing`, for example `Log: Bottom sheet`.
+- Use `and` instead of `+` or `&`.
+- Start documentation Task titles with `Docs:`.
+- Name Epics by an outcome, without an area, for example `Logging walks`.
+
+### Epics
+
+- Only Epics have sub-issues.
+- Put an issue under an Epic when it belongs to a bigger outcome. Leave one-off work without a parent.
+- Don't create an Epic with only one issue or a catch-all Epic.
+- Epics have no Step because they span Steps.
+- An Epic issue starts a STAR story: Context is the Situation, and Goals are the Task. Action and Result go in the Epic doc when it closes.
+
+### User stories
+
+- Start Stories with `As a walker, I want …, so that …`.
+- Name a need, not a screen or design.
+- Add a reason the need doesn't already give.
+- A walker would say it in those words. If a walker wouldn't notice the change, use Task instead.
 
 ## Before merging
 

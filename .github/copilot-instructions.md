@@ -90,7 +90,7 @@ Walk, Log is a contemplative walk journal. People log walks (where, when, how lo
 - Name a Story for a change people using the app would notice. Start its body with a `## User story` section.
 - Name a Task for work only code, docs, or tools would notice. Start documentation Task titles with `Docs:`.
 - Use Epic for work with sub-issues that spans more than one Step. Name an Epic by its outcome without an area prefix.
-- Use Bug for broken behavior, Spike for a question that ends in an ADR, and Design for Figma work that ends in a frame and learning-log entry.
+- Use Bug for broken behavior, Spike for a question that ends in an ADR, and Design for Figma work that ends in a frame and build-log entry.
 - Use `Area: Thing` titles for ordinary issues. Use "and" instead of "+" or "&". Keep this rule for open and closed issues.
 - Put an issue under an Epic when it belongs to a larger outcome. Don't add an Epic with only one issue or create a Misc Epic.
 - Closed issues keep their type, Epic, and title. Rebuild a missing task-style body from the issue, its commits, and Step summaries. Keep duplicate or empty closed issues closed, without a type and off the board.
@@ -129,7 +129,7 @@ Update docs in the same PR as the change, using this map:
 - Setup, environment variables, or local tooling → `docs/tooling.md`, `.env.example`
 - Browser verification steps → `docs/testing.md`
 - A choice between real options → a new ADR in `docs/decisions/`, using `docs/decisions/template.md`
-- A concept introduced or used → `docs/learning-log.md`
+- Project records and concepts → `docs/build-log.md` and `docs/epics/`
 - Step summaries and `/write-step-summary` → `docs/steps/template.md`, `docs/steps/`, and `.github/skills/write-step-summary/SKILL.md`
 - Branching, commits, issues, pull requests, or review workflow → `CONTRIBUTING.md`, `.github/copilot-instructions.md`, `.github/instructions/docs.instructions.md`, `.github/commit-instructions.md`, `.github/pull_request_template.md`, `.github/ISSUE_TEMPLATE/task.md`, and the relevant `.github/skills/` file
 - Any new project documentation → add it to `docs/README.md`

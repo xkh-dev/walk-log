@@ -43,7 +43,7 @@ Signed-in walks appear from a display cache right away while the app checks for 
 - Moved route screens to `src/pages/`, reusable UI to `src/components/`, and non-UI modules to `src/lib/`. ([#48](https://github.com/xkh-dev/walk-log/issues/48))
 - Added GitHub CLI setup for issues and project board work. ([#47](https://github.com/xkh-dev/walk-log/issues/47))
 - Protected formula-like walk text in CSV exports and imports. ([#56](https://github.com/xkh-dev/walk-log/issues/56), [#57](https://github.com/xkh-dev/walk-log/pull/57))
-- Updated the repository documentation, learning log, setup guides, and pull-request workflow. ([#54](https://github.com/xkh-dev/walk-log/pull/54), [#58](https://github.com/xkh-dev/walk-log/pull/58))
+- Updated the repository documentation, setup guides, and pull-request workflow. ([#54](https://github.com/xkh-dev/walk-log/pull/54), [#58](https://github.com/xkh-dev/walk-log/pull/58))
 - Added pull-request checks for dependencies, build, lint, and documentation. ([#55](https://github.com/xkh-dev/walk-log/pull/55), [#58](https://github.com/xkh-dev/walk-log/pull/58))
 
 ## Decisions
