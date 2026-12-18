@@ -6,6 +6,12 @@ labels: ''
 assignees: ''
 ---
 
+## User story
+
+<!-- Story issues only. Delete this section for Epic, Task, Bug, Spike, and Design issues. -->
+
+As a person using Walk, Log, I want to <!-- a specific outcome -->, so I can keep a calm record of my walks.
+
 ## Context
 
 <!-- Why this change matters, in one to three sentences. Link the issues or docs it builds on. -->

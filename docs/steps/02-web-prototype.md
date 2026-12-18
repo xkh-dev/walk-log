@@ -73,7 +73,7 @@ Use CSV to back up, restore, or move walks. Re-importing skips walks that alread
 
 - Moved the repository to the project root after finding it had been published from `src/`.
 - Wrote the product brief, README, Copilot instructions, and design-system docs as project memory. ([#2](https://github.com/xkh-dev/walk-log/issues/2), [#12](https://github.com/xkh-dev/walk-log/issues/12))
-- Set up the project board with Board and Map views, web iterations, fidelity phases, and work-kind fields. ([#24](https://github.com/xkh-dev/walk-log/issues/24))
+- Set up the project board with Board and Map views, web iterations, fidelity phases, and project fields. ([#24](https://github.com/xkh-dev/walk-log/issues/24))
 - Started building features directly in VS Code with Copilot, reviewing each change before committing.
 
 ## Decisions

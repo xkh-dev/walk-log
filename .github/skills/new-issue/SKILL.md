@@ -9,6 +9,8 @@ Turn the description you provide into one focused issue that follows `.github/IS
 
 Write the body in plain planning style, following `.github/instructions/docs.instructions.md`:
 
+- **Issue type**: choose Epic, Story, Task, Bug, Spike, or Design.
+- **User story**: for a Story, start the body with `## User story` and delete the template section for every other type.
 - **Context**: one to three sentences on why the change matters. Link related issues and docs inline.
 - **Goals**: outcomes someone can check in the app or the pull request, such as "Reloading in dark mode shows no light flash." Don't list implementation steps here.
 - **Non-goals**: what the work leaves out on purpose, with the issue it belongs to when there is one.
@@ -17,7 +19,7 @@ Write the body in plain planning style, following `.github/instructions/docs.ins
 
 Delete unused optional sections and all template comments. Don't repeat repository-wide rules, such as passing checks or adding no dependencies. `.github/copilot-instructions.md` already covers them. Don't write instructions to an agent or a chat reply.
 
-Preserve an exact title you provide. Otherwise, write a concise title using the commit title rules in `.github/commit-instructions.md`.
+Preserve an exact title you provide. Otherwise, write a concise title using the commit title rules in `.github/commit-instructions.md`. Use `Area: Thing` for ordinary issues, `Docs: Thing` for documentation Tasks, and an outcome-only title for an Epic. Use "and" instead of "+" or "&".
 
 Before any GitHub write command, check `gh auth status` and show the exact command. Create the issue in `xkh-dev/walk-log`, add it to the `Steps` project, and set its Status to `Back, Log`. Follow `.github/copilot-instructions.md` for project IDs and issue creation details. Verify the issue and project status, then report the issue link.
 

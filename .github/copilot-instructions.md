@@ -86,6 +86,15 @@ Walk, Log is a contemplative walk journal. People log walks (where, when, how lo
 
 - Use the GitHub CLI (`gh`) for issues and the `Steps` project in `xkh-dev/walk-log`.
 - Issues follow `.github/ISSUE_TEMPLATE/task.md`. An issue's Goals define when the work is done; its Non-goals are out of bounds. Don't paste chat replies or status updates into issue bodies; use comments.
+- Use an issue type for every open issue: Epic, Story, Task, Bug, Spike, or Design. The Steps board doesn't use a Kind field.
+- Name a Story for a change people using the app would notice. Start its body with a `## User story` section.
+- Name a Task for work only code, docs, or tools would notice. Start documentation Task titles with `Docs:`.
+- Use Epic for work with sub-issues that spans more than one Step. Name an Epic by its outcome without an area prefix.
+- Use Bug for broken behavior, Spike for a question that ends in an ADR, and Design for Figma work that ends in a frame and learning-log entry.
+- Use `Area: Thing` titles for ordinary issues. Use "and" instead of "+" or "&". Keep this rule for open and closed issues.
+- Put an issue under an Epic when it belongs to a larger outcome. Don't add an Epic with only one issue or create a Misc Epic.
+- Closed issues keep their type, Epic, and title. Rebuild a missing task-style body from the issue, its commits, and Step summaries. Keep duplicate or empty closed issues closed, without a type and off the board.
+- Work step by step, oldest first, then backlog.
 - Before any GitHub write command, show the exact command. Check `gh auth status` first. If the required scope is missing, run the `gh auth refresh` command GitHub recommends and wait for browser authorization to finish; never ask for or share tokens.
 - Create issues with the user's exact title and body, writing the body to a temporary file first:
   `gh issue create --repo xkh-dev/walk-log --title "<title>" --body-file "<temp-file>" --project "Steps"`
