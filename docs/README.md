@@ -26,6 +26,7 @@ Browse this index to find project documentation, implementation guidance, and re
 - [Design system](design-system.md) — CSS tokens, depth, themes, and component conventions.
 - [Stats plan](stats-plan.md) — calculations and limits in the current Stats screen.
 - [ADR template](decisions/template.md) — required sections for a new decision record.
+- [Epic template](epics/template.md) — the brief and review structure for project epics.
 - [Step summary template](steps/template.md) — required sections for one Step summary.
 - [Step summaries](steps/) — summaries of shipped work and remaining open items for each Step.
 
@@ -37,7 +38,7 @@ Browse this index to find project documentation, implementation guidance, and re
 
 ## Learning
 
-- [Learning log](learning-log.md) — concepts introduced or used by merged pull requests.
+- [Build log](build-log.md) — why work changed Walk, Log, grouped by Step.
 
 ## Repository guidance
 

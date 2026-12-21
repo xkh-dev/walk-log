@@ -12,7 +12,7 @@ Given an issue number:
 3. Pull the latest `main` with a fast-forward-only update, then create a branch named by the rule in `CONTRIBUTING.md`.
 4. Implement the issue with focused changes.
 5. Update relevant documentation using the docs map in `.github/copilot-instructions.md`.
-6. Add a learning-log entry when the change introduces or relies on a concept worth studying. Use the concept's name as the bold label and end the heading with the PR number.
+6. Add the build-log entry for Story, Task, Bug, and Spike issues in the same branch. Title it `YYYY-MM-DD · #<issue> <issue title>`, list the PR numbers, and include the type-specific content. For a Spike that needs code, also write an ADR. Do not write learning-log entries.
 7. Run the relevant tests and checks, then report the result for every goal and what to test by hand.
 8. End with a numbered handover guide for the user. Do not commit, push, open a pull request, wait for pull request checks, merge, or delete branches. Fill in the commands and text for this task:
    1. Check changes with `git status --short`, `git diff --check`, and `git diff`.
@@ -22,6 +22,7 @@ Given an issue number:
    5. Provide a PR title that follows `.github/commit-instructions.md` and a copyable PR description using every heading and checklist item, in order, from `.github/pull_request_template.md`. Fill in the details, include `Closes #<number>`, and accurately report goal checks and manual testing.
    6. Explain that the user should wait for required checks, then squash-merge the PR.
    7. Provide a cleanup command using the actual branch name to switch to `main`, pull it with `--ff-only`, and delete the merged branch with `git branch -D`. Explain that squash merging can make `git branch -d` refuse deletion.
+   8. Include `Build log entry: added` or `Build log entry: not needed` with the reason.
 
 ## Related
 
