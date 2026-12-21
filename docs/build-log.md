@@ -71,6 +71,12 @@ This log records why work changed Walk, Log, one entry for each project issue. E
 
 ## Step 5
 
+### 2026-12-21 · #99 Docs: Epic docs for finished epics
+
+- PRs: pending
+- What changed: Added finished epic briefs and reviews for logging walks, sign-in and sync, and the project workflow. Each brief says it was written after the epic from the Step summaries and links the issues, pull requests, and ADRs recorded for that work.
+- Why: Finished epics need durable records that join the Step summaries, issues, pull requests, and decisions without recreating them in one place.
+
 ### 2026-12-21 · #97 Docs: Merge small reference docs
 
 - PRs: pending
