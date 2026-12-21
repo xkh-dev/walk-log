@@ -58,6 +58,6 @@ Use the shared formatters in [`src/helpers.js`](../src/helpers.js) for dates and
 ## Related
 
 - [Architecture and data flow](architecture.md)
-- [Product brief](product-brief.md)
+- [Repository overview](../README.md)
 - [Copilot instructions](../.github/copilot-instructions.md)
 - [Documentation index](README.md)

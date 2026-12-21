@@ -16,7 +16,7 @@ Write for someone who is smart but hasn't seen the code or the conversation that
 
 ## Principles
 
-- Describe what is true on main now. Plans live only in `docs/roadmap.md`, clearly marked as planned.
+- Describe what is true on main now. Plans live on the Steps board, clearly separate from shipped behavior.
 - Teach, don't just describe. Explain why a part exists and what concept it uses, then link to the file.
 - One source of truth per topic. Link to it instead of repeating it:
   - Fields and schema: `data-model.md`
@@ -47,9 +47,9 @@ Walk, Log voice on top of that: calm and plain. No marketing words, exclamation 
 
 Organize docs by purpose (Diátaxis):
 
-- Explanation: `architecture.md`, `decisions/`, `product-brief.md`, `case-study.md`
-- Reference: `data-model.md`, `design-system.md`, `stats-plan.md`
-- How-to: `CONTRIBUTING.md`, `testing.md`, `tooling.md`
+- Explanation: `architecture.md`, `decisions/`
+- Reference: `data-model.md`, `design-system.md`
+- How-to: `CONTRIBUTING.md`, `testing.md`
 - Overview: root `README.md`, `docs/README.md` (index)
 - Records: `build-log.md`, `epics/`, `steps/`
 

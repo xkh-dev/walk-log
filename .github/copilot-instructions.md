@@ -120,13 +120,13 @@ Walk, Log is a contemplative walk journal. People log walks (where, when, how lo
 Docs live in `docs/`. When editing Markdown, follow `.github/instructions/docs.instructions.md`.
 Update docs in the same PR as the change, using this map:
 
-- Product behavior and boundaries → `README.md`, `docs/product-brief.md`, `docs/case-study.md`
-- Shipped behavior and planned work → `docs/roadmap.md`
+- Product behavior and boundaries → `README.md`
+- Shipped behavior and planned work → the Steps board
 - Walk fields, CSV, database columns, or RLS → `docs/data-model.md`, `supabase/schema.sql`
 - Data flow, sessions, sync, auth, migration, or caching → `docs/architecture.md`
 - Tokens, themes, or shared components → `docs/design-system.md`
-- Stats calculations → `docs/stats-plan.md`
-- Setup, environment variables, or local tooling → `docs/tooling.md`, `.env.example`
+- Stats calculations → `docs/data-model.md`
+- Setup, environment variables, or local tooling → `CONTRIBUTING.md`, `.env.example`
 - Browser verification steps → `docs/testing.md`
 - A choice between real options → a new ADR in `docs/decisions/`, using `docs/decisions/template.md`
 - Project records and concepts → `docs/build-log.md` and `docs/epics/`
