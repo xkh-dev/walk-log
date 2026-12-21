@@ -6,6 +6,9 @@ Browse this index to find project documentation, implementation guidance, and re
 
 - [Documentation index](README.md) — this directory of project documentation.
 - [Repository overview](../README.md) — current features, privacy, technology, and local setup.
+- [Logging walks epic](epics/logging-walks.md) — why and how the first browser walk journal was built.
+- [Sign-in and sync epic](epics/sign-in-and-sync.md) — optional accounts, storage, migration, and the project decisions behind them.
+- [Project workflow epic](epics/workflow.md) — branches, pull requests, Copilot guidance, and project records across the finished workflow work.
 - [Walk card epic](epics/walk-card.md) — the walk card's brief and the in-progress review of its design directions.
 
 ## Explanation
