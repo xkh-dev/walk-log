@@ -34,7 +34,7 @@ See [ADR 003](decisions/003-magic-link-and-passkeys.md).
 
 Each walk leaves a stamp generated from the walk and from the person at that moment, so no two are the same. Walking more makes a stamp different, never better, and nothing is counted toward a total. The idea went through a form, a walk card, material blocks, fabric, and a quilt before arriving at stamps, which people already love: Japanese station stamps, journaling stamps, library stamps, and event stamps.
 
-See [Design process](design-process.md).
+See [Walk card epic](epics/walk-card.md).
 
 ## What remains planned
 
