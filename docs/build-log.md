@@ -71,6 +71,12 @@ This log records why work changed Walk, Log, one entry for each project issue. E
 
 ## Step 5
 
+### 2026-12-21 · #97 Docs: Merge small reference docs
+
+- PRs: pending
+- What changed: Merged the product brief and roadmap into the repository overview, stats calculations into the data model, and setup guidance into Contributing. Removed the redundant reference and case-study documents and updated the docs map and links.
+- Why: Fewer small documents keep one source of truth for each topic and make the repository overview the first-stop introduction to the app.
+
 ### 2026-12-18 · #96 Docs: Build log and records by type
 
 - PRs: pending

@@ -77,11 +77,23 @@ Import validation checks the UUID, date, timestamp, duration, and supported sche
 
 When exporting, the app prefixes text that could be interpreted as a spreadsheet formula with an apostrophe. Import removes that marker only when it is immediately followed by `=`, `+`, `-`, or `@`, so exporting and re-importing a walk preserves its text without changing the saved walk or its Supabase record.
 
+## Stats
+
+The Stats screen turns loaded walks into totals and patterns.
+
+- Walk count is the number of loaded walk records.
+- Total walking time is the sum of each walk's `duration`.
+- The displayed distance is an estimate based on a relaxed pace of 4 km/h: total minutes divided by 60, then multiplied by 4. It isn't measured distance.
+- Time-of-day distribution counts walks with a `whenType` value and shows each category as a share of the categorized walks.
+- Place-type summary counts walks with a `whereType` value. Categories with no walks are hidden, and the most frequent category appears first.
+
+Walks with no time or place category remain in the total walk count and are omitted from that category's distribution. The screen doesn't use location tracking.
+
 ## Supabase mapping
 
 App fields use camelCase. The database uses snake_case; [`src/lib/remoteWalks.js`](../src/lib/remoteWalks.js) maps between them. The canonical table definition and row-level security policies are in [`supabase/schema.sql`](../supabase/schema.sql). Do not duplicate the SQL schema here.
 
-The database has a nullable `updated_at` column reserved for future sync work; the current app doesn't set it. See the [roadmap](roadmap.md) for planned work.
+The database has a nullable `updated_at` column reserved for future sync work; the current app doesn't set it. Planned work is tracked on the [Steps board](https://github.com/users/xkh-dev/projects/2).
 
 ## Related
 

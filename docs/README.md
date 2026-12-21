@@ -6,9 +6,6 @@ Browse this index to find project documentation, implementation guidance, and re
 
 - [Documentation index](README.md) — this directory of project documentation.
 - [Repository overview](../README.md) — current features, privacy, technology, and local setup.
-- [Product brief](product-brief.md) — product purpose, intended audience, and boundaries.
-- [Roadmap](roadmap.md) — shipped behavior and explicitly planned work.
-- [Case study](case-study.md) — the product's implementation choices and tradeoffs.
 - [Walk card epic](epics/walk-card.md) — the walk card's brief and the in-progress review of its design directions.
 
 ## Explanation
@@ -24,7 +21,6 @@ Browse this index to find project documentation, implementation guidance, and re
 
 - [Data model](data-model.md) — walk fields, persistence, CSV format, and schema mapping.
 - [Design system](design-system.md) — CSS tokens, depth, themes, and component conventions.
-- [Stats plan](stats-plan.md) — calculations and limits in the current Stats screen.
 - [ADR template](decisions/template.md) — required sections for a new decision record.
 - [Epic template](epics/template.md) — the brief and review structure for project epics.
 - [Step summary template](steps/template.md) — required sections for one Step summary.
@@ -34,7 +30,6 @@ Browse this index to find project documentation, implementation guidance, and re
 
 - [Contributing](../CONTRIBUTING.md) — branch, commit, pull request, and review workflow.
 - [Manual testing](testing.md) — signed-out, signed-in, migration, and passkey checks.
-- [Developer tooling](tooling.md) — local app, environment, Supabase, and GitHub CLI setup.
 
 ## Learning
 

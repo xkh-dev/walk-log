@@ -2,6 +2,45 @@
 
 When you change Walk, Log, use this workflow to keep the work focused and prepare it for review. Keep logging optional, protect personal walk data, and preserve the calm product experience.
 
+## Set up
+
+Install Node.js and npm using versions supported by the Vite version in `package.json`. From the repository root, copy the example environment file, add your Supabase project values, install packages, and start Vite:
+
+```bash
+cp .env.example .env.local
+npm install
+npm run dev
+```
+
+Set `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` in `.env.local`. Vite exposes `VITE_` variables to browser code, so use only a publishable key. Never put a service-role or secret key in this file. `.env.local` is ignored by Git.
+
+Install GitHub CLI and sign in through its browser flow:
+
+```bash
+gh auth login --hostname github.com --web --git-protocol https
+gh auth status
+```
+
+Use `gh` for repository issues, pull requests, and project-board work. Check `gh <command> --help` when a command or flag is unfamiliar. Never paste an access token into chat or commit one to the repository.
+
+The app uses a Supabase project for authentication and signed-in walk storage. The database schema and row-level security policies are in [`supabase/schema.sql`](supabase/schema.sql). The browser client uses the project URL and publishable key; it doesn't use a secret key.
+
+Ask before changing the database schema, row-level security, or authentication settings. Keep approved schema changes reproducible in the repository and update the [data model](docs/data-model.md).
+
+Open the repository folder in VS Code and sign in to GitHub Copilot. Review proposed commands and edits before approving them. Follow the [Copilot instructions](.github/copilot-instructions.md) and [Markdown writing rules](.github/instructions/docs.instructions.md). Don't share tokens, passwords, or real `.env.local` values in chat.
+
+Run the production build, JavaScript linter, tests, and documentation checks:
+
+```bash
+npm ci
+npm run build
+npm run lint
+npm test
+npx --yes markdownlint-cli2 --config .markdownlint.jsonc 'README.md' 'CONTRIBUTING.md' '.github/**/*.md' 'docs/**/*.md'
+```
+
+The pull request CI workflow builds the app, runs the linter and tests, and runs the documentation workflow.
+
 ## Branch and pull request workflow
 
 1. Start from a clean `main`, pull its latest changes, and create a focused branch. Use `<issue-number>-<short-name>` when there's an issue. The short name is two to four lowercase words from the issue title, joined by hyphens (for example, `72-start-task-handover`). Without an issue, use a short descriptive name without a number.
@@ -88,4 +127,3 @@ Follow the [commit message instructions](.github/commit-instructions.md). Keep t
 
 - [Documentation index](docs/README.md)
 - [Manual testing](docs/testing.md)
-- [Developer tooling](docs/tooling.md)

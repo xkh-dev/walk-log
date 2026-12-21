@@ -148,8 +148,7 @@ Looking for a real-world reference worked better than inventing a material. Stam
 
 ## Related
 
-- [Case study](../case-study.md)
 - [Design system](../design-system.md)
-- [Product brief](../product-brief.md)
+- [Repository overview](../README.md)
 - [Step 4 summary](../steps/04-frontend-and-docs.md)
 - [Walk card epic](https://github.com/xkh-dev/walk-log/issues/21)
